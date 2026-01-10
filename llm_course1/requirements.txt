@@ -1,0 +1,5 @@
+datasets==2.17.0
+torch==2.1.0
+torchdata==0.7.0
+transformers==4.27.2
+#pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
