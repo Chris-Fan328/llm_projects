@@ -1,0 +1,88 @@
+---------------------------------------------------------------------------------------------------
+0FEW SHOT:SHOT_NUM0
+MODEL GENERATION:
+#Person1#: You could add a painting program to your software. #Person2#: That would be a bonus. #Person1#: You might also want to upgrade your hardware. #Person1#
+---------------------------------------------------------------------------------------------------
+1FEW SHOT:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software. #Person1 wants to add a CD-ROM drive.
+---------------------------------------------------------------------------------------------------
+2FEW SHOT:SHOT_NUM2
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software. #Person1 wants to add a CD-ROM drive.
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:0_NONE:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software. #Person1 wants to add a CD-ROM drive.
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:1_IMPLICIT:SHOT_NUM1
+MODEL GENERATION:
+#Person1: I'm considering upgrading my system. #Person2: I'm not sure what exactly I would need. #Person1: You could add a painting program to your software. #Person2:
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:2_STRUCTURED:SHOT_NUM1
+MODEL GENERATION:
+#Person1: I'm considering upgrading my system. #Person2: I'm not sure what exactly I would need. #Person1: I could add a painting program to your software. #Person2:
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:3_EXPLICIT:SHOT_NUM1
+MODEL GENERATION:
+#Person1: I'm considering upgrading my system. #Person2: I'm not sure what exactly I would need. #Person1: You could consider adding a painting program to your software. #Person2
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.1:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software. #Person1 wants to upgrade his hardware.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.2:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software. #Person1 wants to add a CD-ROM drive.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.3:SHOT_NUM1
+MODEL GENERATION:
+#Person1 offers some suggestions for upgrading their system.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.4:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.5:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system to a newer version of software.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.6:SHOT_NUM1
+MODEL GENERATION:
+#Person2 proposes to upgrade their system. They need a better processor, memory and modem. They plan to add a CD-ROM drive, since most new software programs are coming out on CDs.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.7:SHOT_NUM1
+MODEL GENERATION:
+#Person2 wants to upgrade his software to a newer version of Windows. He has some technical advice from #1.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.8:SHOT_NUM1
+MODEL GENERATION:
+#Person1 tells you that he wants to upgrade Windows, but it's not clear what he will need.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.9:SHOT_NUM1
+MODEL GENERATION:
+#Person2 would like to upgrade a computer.
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP1.0:SHOT_NUM1
+MODEL GENERATION:
+#Person1 suggests a new hardware because in this day and age technology is just changing, and most software programs are coming out on CDs.
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.5:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software. #Person1 wants to add a CD-ROM drive.
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.8:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software.
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.85:SHOT_NUM1
+MODEL GENERATION:
+#Person1 is considering upgrading his computer. He needs a better processor, memory and modem. He also needs a CD-ROM drive.
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.9:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his system. #Person2 wants to add a painting program to his software.
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.95:SHOT_NUM1
+MODEL GENERATION:
+#Person1 wants to upgrade his computer. He needs to buy a new computer.

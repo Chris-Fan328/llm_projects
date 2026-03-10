@@ -1,0 +1,591 @@
+---------------------------------------------------------------------------------------------------
+0FEW SHOT:SHOT_NUM0
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What was going on?
+
+---------------------------------------------------------------------------------------------------
+1FEW SHOT:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+2FEW SHOT:SHOT_NUM2
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Can I help you?
+#Person2#: I'd like to buy a new mobile phone please.
+#Person1#: Ok, would you like a phone with camera and MP3 player?
+#Person2#: Yes please. And I'd like to be able to make video calls too.
+What was going on?
+#Person1# helps #Person2# to choose a new phone.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:0_NONE:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:1_IMPLICIT:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+Write a concise summary of the dialogue, clearly attributing key points to the correct speaker when necessary (e.g., who proposed what, who agreed). Only output the summary.
+
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:2_STRUCTURED:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+Organize the dialogue into phases, then write the final summary.1) Context / background:2) Main discussion points:3) Decision / resolution:4) Next steps / follow-ups:Summary (2-3 sentences): ...
+
+---------------------------------------------------------------------------------------------------
+1FEW SHOT&COT:3_EXPLICIT:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+Let’s think step by step.1) Identify the main topic of the dialogue.2) List the key facts and who said them.3) Identify any decisions, agreements, or action items.4) Write a concise summary based on the above.Output your steps and then the final summary.
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.1:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.2:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.3:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.4:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.5:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.6:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.7:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.8:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP0.9:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOT&COT&TEMP1.0:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.5:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.8:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.85:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.9:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
+---------------------------------------------------------------------------------------------------
+1SHOTS&COT&[TEMP0.2]&TOP_P0.95:SHOT_NUM1
+
+Dialogue:
+#Person1#: What time is it, Tom?
+#Person2#: Just a minute. It's ten to nine by my watch.
+#Person1#: Is it? I had no idea it was so late. I must be off now.
+#Person2#: What's the hurry?
+#Person1#: I must catch the nine-thirty train.
+#Person2#: You've plenty of time yet. The railway station is very close. It won't take more than twenty minutes to get there.
+What was going on?
+#Person1# is in a hurry to catch a train. Tom tells #Person1# there is plenty of time.
+
+Dialogue:
+#Person1#: Have you considered upgrading your system?
+#Person2#: Yes, but I'm not sure what exactly I would need.
+#Person1#: You could consider adding a painting program to your software. It would allow you to make up your own flyers and banners for advertising.
+#Person2#: That would be a definite bonus.
+#Person1#: You might also want to upgrade your hardware because it is pretty outdated now.
+#Person2#: How can we do that?
+#Person1#: You'd probably need a faster processor, to begin with. And you also need a more powerful hard disc, more memory and a faster modem. Do you have a CD-ROM drive?
+#Person2#: No.
+#Person1#: Then you might want to add a CD-ROM drive too, because most new software programs are coming out on Cds.
+#Person2#: That sounds great. Thanks.
+What as going on?
+
+
