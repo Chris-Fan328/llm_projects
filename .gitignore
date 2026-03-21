@@ -4,3 +4,8 @@
 __pycache__/
 *.pyc
 outputs/
+fine_tune/flan*
+fine_tune/peft-*
+fine_tune/dialogue-summary-training-1770296181
+rlhf/peft-dialogue-summary-checkpoint-local-v2
+
